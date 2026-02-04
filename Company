@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apple Inc – LookUpany</title>
+  <meta name="description" content="Lookup Apple Inc company information instantly. Get official details, addresses, registration info, and more.">
+
+  <!-- Schema.org structured data for SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Apple Inc",
+    "url": "https://lookupany.github.io/company/apple-inc",
+    "logo": "https://lookupany.github.io/images/apple-logo.png",
+    "sameAs": [
+      "https://www.apple.com"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <h1>Apple Inc – Company Lookup</h1>
+    <nav>
+      <a href="/company/google-inc.html">Google Inc</a> |
+      <a href="/company/microsoft-corp.html">Microsoft Corp</a> |
+      <a href="/index.html">All Companies</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Company Information</h2>
+      <p>
+        <strong>Name:</strong> Apple Inc<br>
+        <strong>Registered in:</strong> California, USA<br>
+        <strong>Official Filing:</strong> <a href="https://www.sos.ca.gov/business-programs" target="_blank"_
